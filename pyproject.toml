@@ -1,0 +1,30 @@
+[project]
+name = "quackpipe"
+version = "0.1.0"
+description = "Your new addiction to fast, flexible data pipelines. The quickest high from local to cloud."
+authors = [
+    { name = "Christopher Mortimer", email = "christopher@mortimer.xyz" },
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "boto3 (>=1.38.11,<2.0.0)",
+    "pandas (>=2.2.3,<3.0.0)",
+    "duckdb==1.1.3",
+    "python-dotenv (>=1.1.0,<2.0.0)",
+    "openpyxl (>=3.1.5,<4.0.0)",
+    "charset-normalizer",
+]
+
+[tool.poetry]
+packages = [{ include = "quackpipe", from = "src" }]
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.5"
+toml = "^0.10.2"
+setuptools = "^80.4.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

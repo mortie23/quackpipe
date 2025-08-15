@@ -1,0 +1,4 @@
+member_account_id    = "000000000000"
+my_public_ip         = "0.0.0.0"
+ssh_public_key       = "ssh-ed25519 AA... your_email@example.com"
+account_email_domain = "domain.com"
